@@ -1,0 +1,7 @@
+{
+  "name": "E-Grammar Master Pro",
+  "description": "Ứng dụng học ngữ pháp tiếng Anh toàn diện cho học sinh lớp 1-12 với lộ trình cá nhân hóa AI, kho bài tập phong phú và trợ lý học tập thông minh Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
